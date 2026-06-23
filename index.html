@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه فرود سفیران آکادمیا</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Vazir', 'Tahoma', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+        .section {
+            background: #f5f5f5;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        .section h3 {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .phone-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            font-size: 18px;
+            direction: ltr;
+        }
+        .phone-item:last-child { margin-bottom: 0; }
+        .phone-icon { font-size: 22px; }
+        .phone-number {
+            color: #333;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 16px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin: 5px;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        .btn-whatsapp { background: #25D366; }
+        .btn-whatsapp:hover { box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4); }
+        .btn-telegram { background: #0088cc; }
+        .btn-telegram:hover { box-shadow: 0 5px 20px rgba(0, 136, 204, 0.4); }
+        .btn-instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .btn-instagram:hover { box-shadow: 0 5px 20px rgba(220, 39, 67, 0.4); }
+        .btn-website { background: #4CAF50; }
+        .btn-website:hover { box-shadow: 0 5px 20px rgba(76, 175, 80, 0.4); }
+        .btn-location { background: #FF5722; }
+        .btn-location:hover { box-shadow: 0 5px 20px rgba(255, 87, 34, 0.4); }
+        .footer {
+            margin-top: 25px;
+            color: #999;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🚀 سفیران آکادمیا</h1>
+        <p class="subtitle">با ما در ارتباط باشید</p>
+
+        <div class="section">
+            <h3>🔗 لینک‌های مفید</h3>
+            <a href="https://www.safiranacademia.ir" class="btn btn-website" target="_blank">🌐 وبسایت</a>
+            <a href="https://nshn.ir/527bAyao_CMkEE" class="btn btn-location" target="_blank">📍 لوکیشن</a>
+        </div>
+
+        <div class="section">
+            <h3>💬 شبکه‌های اجتماعی</h3>
+            <div class="social-links">
+                <a href="https://wa.me/989961810721" class="btn btn-whatsapp" target="_blank">💬 واتساپ</a>
+                <a href="https://t.me/safiranacademia" class="btn btn-telegram" target="_blank">✈️ تلگرام</a>
+                <a href="https://instagram.com/safiran.academia" class="btn btn-instagram" target="_blank">📸 اینستاگرام</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>📞 شماره‌های تماس</h3>
+            <div class="phone-item">
+                <span class="phone-icon">🏢</span>
+                <span class="phone-number">۰۴۱-۳۵۵۶۵۳۵۱</span>
+            </div>
+            <div class="phone-item">
+                <span class="phone-icon">📱</span>
+                <span class="phone-number">۰۹۹۶۱۸۱۰۷۲۱</span>
+            </div>
+            <div style="margin-top: 15px;">
+                <a href="tel:04135565351" class="btn">📞 تماس با دفتر</a>
+                <a href="tel:09961810721" class="btn">📱 تماس با موبایل</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            ساخته شده با ❤️ برای سفیران آکادمیا
+        </div>
+    </div>
+</body>
+</html>
